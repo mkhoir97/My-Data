@@ -1,0 +1,6 @@
+{
+  "name": "Membagi Pecahan dengan Bilangan Asli",
+  "description": "Video pembelajaran animasi dan media interaktif Matematika Kelas VI SD berdasarkan storyboard Pembagian Pecahan dengan Bilangan Asli (H01–H16).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
